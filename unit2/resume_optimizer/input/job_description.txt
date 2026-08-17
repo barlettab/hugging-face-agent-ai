@@ -1,0 +1,8 @@
+We are looking for a Junior Data Analyst.
+
+Requirements:
+- Python
+- SQL
+- Power BI
+- Data visualization
+- Data analysis

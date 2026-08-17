@@ -1,0 +1,26 @@
+HEADLINE
+
+Data Analyst Intern @ BRB | Python | SQL | Machine Learning | Power BI
+
+
+ABOUT
+
+Data analyst focused on Python, SQL, machine learning and data visualization.
+
+
+EXPERIENCE
+
+Data Analyst Intern — BRB
+
+Built Power BI dashboards for monitoring machine learning models.
+Automated data analysis workflows using Python.
+Worked with SQL and data visualization.
+
+
+SKILLS
+
+Python
+SQL
+Power BI
+Machine Learning
+Data Visualization
