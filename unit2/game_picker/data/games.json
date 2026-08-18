@@ -1,0 +1,65 @@
+[
+    {
+        "title": "The Legend of Zelda: Breath of the Wild",
+        "platform": "Nintendo Switch",
+        "genres": ["Adventure", "Action", "Open World"],
+        "difficulty": "Medium",
+        "vibe": ["exploration", "immersive"]
+    },
+    {
+        "title": "The Legend of Zelda: Link's Awakening",
+        "platform": "Nintendo Switch",
+        "genres": ["Adventure", "Action", "Puzzle"],
+        "difficulty": "Medium",
+        "vibe": ["cozy", "charming", "relaxed"]
+    },
+    {
+        "title": "Super Mario Odyssey",
+        "platform": "Nintendo Switch",
+        "genres": ["Platformer", "Adventure"],
+        "difficulty": "Easy",
+        "vibe": ["colorful", "playful", "relaxed"]
+    },
+    {
+        "title": "Animal Crossing: New Horizons",
+        "platform": "Nintendo Switch",
+        "genres": ["Simulation", "Life"],
+        "difficulty": "Easy",
+        "vibe": ["cozy", "relaxed", "peaceful"]
+    },
+    {
+        "title": "Mario Kart 8 Deluxe",
+        "platform": "Nintendo Switch",
+        "genres": ["Racing", "Multiplayer"],
+        "difficulty": "Easy",
+        "vibe": ["competitive", "playful"]
+    },
+    {
+        "title": "Metroid Dread",
+        "platform": "Nintendo Switch",
+        "genres": ["Action", "Adventure", "Platformer"],
+        "difficulty": "Hard",
+        "vibe": ["intense", "challenging"]
+    },
+    {
+        "title": "Fire Emblem: Three Houses",
+        "platform": "Nintendo Switch",
+        "genres": ["Strategy", "RPG"],
+        "difficulty": "Hard",
+        "vibe": ["strategic", "story-driven"]
+    },
+    {
+        "title": "Kirby and the Forgotten Land",
+        "platform": "Nintendo Switch",
+        "genres": ["Platformer", "Adventure"],
+        "difficulty": "Easy",
+        "vibe": ["cozy", "cute", "playful"]
+    },
+    {
+        "title": "Splatoon 3",
+        "platform": "Nintendo Switch",
+        "genres": ["Action", "Multiplayer", "Shooter"],
+        "difficulty": "Medium",
+        "vibe": ["energetic", "competitive", "playful"]
+    }
+]
