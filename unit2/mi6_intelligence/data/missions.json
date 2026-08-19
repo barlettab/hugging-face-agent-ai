@@ -1,0 +1,585 @@
+{
+  "missions": {
+    "casino_royale": {
+      "title": "Casino Royale",
+      "agent": "007",
+      "locations": [
+        {
+          "name": "Prague, Czech Republic",
+          "latitude": 50.0755,
+          "longitude": 14.4378,
+          "role": "007 eliminates Dryden and Fisher to earn his 00 status.",
+          "vehicles": []
+        },
+        {
+          "name": "Madagascar",
+          "latitude": -18.8792,
+          "longitude": 46.8691,
+          "role": "007 pursues bomb-maker Mollaka through a construction site and retrieves his mobile phone.",
+          "vehicles": [
+            "new_holland_w190"
+          ]
+        },
+        {
+          "name": "London, United Kingdom",
+          "latitude": 51.5074,
+          "longitude": -0.1278,
+          "role": "007 investigates intelligence recovered from Mollaka's phone and traces its connection to the Bahamas.",
+          "vehicles": []
+        },
+        {
+          "name": "Nassau, Bahamas",
+          "latitude": 25.0443,
+          "longitude": -77.3504,
+          "role": "007 investigates Alex Dimitrios, wins his Aston Martin DB5 in a poker game, and obtains intelligence about a planned attack.",
+          "vehicles": [
+            "ford_mondeo",
+            "aston_martin_db5_1964"
+          ]
+        },
+        {
+          "name": "Miami, Florida",
+          "latitude": 25.7617,
+          "longitude": -80.1918,
+          "role": "007 eliminates Alex Dimitrios and prevents a terrorist attack on the Skyfleet prototype at Miami International Airport.",
+          "vehicles": []
+        },
+        {
+          "name": "Montenegro",
+          "latitude": 42.7087,
+          "longitude": 19.3744,
+          "role": "007 participates in the high-stakes poker tournament at Casino Royale to bankrupt Le Chiffre.",
+          "vehicles": [
+            "aston_martin_dbs_v12"
+          ]
+        },
+        {
+          "name": "Venice, Italy",
+          "latitude": 45.4408,
+          "longitude": 12.3155,
+          "role": "007 discovers Vesper's betrayal and attempts to rescue her during the confrontation in a collapsing building.",
+          "vehicles": []
+        },
+        {
+          "name": "Lake Como, Italy",
+          "latitude": 45.9900,
+          "longitude": 9.2572,
+          "role": "007 tracks down Mr. White and captures him for MI6 interrogation.",
+          "vehicles": []
+        }
+      ],
+      "vehicles": [
+        {
+          "id": "new_holland_w190",
+          "name": "New Holland W190 Wheel Loader",
+          "type": "Heavy Construction Vehicle",
+          "role": "Commandeered by Bond during the Madagascar pursuit of Mollaka to break through construction barriers.",
+          "estimated_value_usd": 250000,
+          "status": "operational"
+        },
+        {
+          "id": "ford_mondeo",
+          "name": "Ford Mondeo",
+          "type": "Rental Sedan",
+          "role": "Used by Bond for transportation after arriving in the Bahamas.",
+          "estimated_value_usd": 25000,
+          "status": "operational"
+        },
+        {
+          "id": "aston_martin_db5_1964",
+          "name": "1964 Aston Martin DB5",
+          "type": "Classic Sports Car",
+          "role": "Won by Bond from Alex Dimitrios in a poker game and used for transportation in the Bahamas.",
+          "estimated_value_usd": 1200000,
+          "status": "operational"
+        },
+        {
+          "id": "aston_martin_dbs_v12",
+          "name": "Aston Martin DBS V12",
+          "type": "Sports Car",
+          "role": "MI6-issued vehicle used by Bond during the Montenegro operation and later destroyed during the pursuit of Le Chiffre.",
+          "estimated_value_usd": 300000,
+          "status": "destroyed"
+        }
+      ]
+    },
+
+    "quantum_of_solace": {
+      "title": "Quantum of Solace",
+      "agent": "007",
+      "locations": [
+        {
+          "name": "Lake Garda, Italy",
+          "latitude": 45.604,
+          "longitude": 10.668,
+          "role": "007 escapes pursuers while transporting Mr. White during the opening operation.",
+          "vehicles": [
+            "aston_martin_dbs_v12",
+            "alfa_romeo_159"
+          ]
+        },
+        {
+          "name": "Siena, Italy",
+          "latitude": 43.3188,
+          "longitude": 11.3308,
+          "role": "007 delivers Mr. White to an MI6 safe location and continues investigating the organization responsible for Vesper's death.",
+          "vehicles": []
+        },
+        {
+          "name": "London, United Kingdom",
+          "latitude": 51.5074,
+          "longitude": -0.1278,
+          "role": "007 works with MI6 to investigate the organization known as Quantum and trace its members.",
+          "vehicles": [
+            "range_rover_sport"
+          ]
+        },
+        {
+          "name": "Port-au-Prince, Haiti",
+          "latitude": 18.5944,
+          "longitude": -72.3074,
+          "role": "007 searches for Edmund Slate and follows leads connecting him to Dominic Greene and Quantum.",
+          "vehicles": [
+            "sunseeker_superhawk_43",
+            "ford_ka"
+          ]
+        },
+        {
+          "name": "Bregenz, Austria",
+          "latitude": 47.5031,
+          "longitude": 9.7471,
+          "role": "007 infiltrates the Tosca opera to identify Quantum members and track Dominic Greene.",
+          "vehicles": []
+        },
+        {
+          "name": "La Paz, Bolivia",
+          "latitude": -16.4897,
+          "longitude": -68.1193,
+          "role": "007 works to stop Dominic Greene's plan to control Bolivia's water supply and dismantle Quantum's operation.",
+          "vehicles": [
+            "ford_ka",
+            "montesa_motorcycle"
+          ]
+        },
+        {
+          "name": "Atacama Desert, Chile",
+          "latitude": -23.8634,
+          "longitude": -69.132,
+          "role": "007 confronts Greene and General Medrano at the abandoned hotel during the final operation.",
+          "vehicles": []
+        },
+        {
+          "name": "Kazan, Russia",
+          "latitude": 55.7879,
+          "longitude": 49.1233,
+          "role": "007 confronts Quantum operative Yusef Kabira, spares his life to turn him over to MI6 for interrogation, and discards Vesper Lynd's necklace in the snow.",
+          "vehicles": []
+        }
+      ],
+      "vehicles": [
+        {
+          "id": "aston_martin_dbs_v12",
+          "name": "Aston Martin DBS V12",
+          "type": "Sports Car",
+          "role": "Driven by Bond during the opening pursuit while transporting Mr. White.",
+          "estimated_value_usd": 300000,
+          "status": "destroyed"
+        },
+        {
+          "id": "alfa_romeo_159",
+          "name": "Alfa Romeo 159",
+          "type": "Sports Sedan",
+          "role": "Used by pursuers during the opening chase against Bond.",
+          "estimated_value_usd": 35000,
+          "status": "destroyed"
+        },
+        {
+          "id": "sunseeker_superhawk_43",
+          "name": "Sunseeker Superhawk 43",
+          "type": "Speedboat",
+          "role": "Used during the Haiti operation while Bond pursues Greene's operation and rescues Camille.",
+          "estimated_value_usd": 1000000,
+          "status": "operational"
+        },
+        {
+          "id": "ford_ka",
+          "name": "Ford Ka",
+          "type": "Compact Car",
+          "role": "Used by Camille during the Haiti and Bolivia operations.",
+          "estimated_value_usd": 18000,
+          "status": "operational"
+        },
+        {
+          "id": "range_rover_sport",
+          "name": "Range Rover Sport",
+          "type": "SUV",
+          "role": "Used during operations connected to the investigation of Quantum.",
+          "estimated_value_usd": 80000,
+          "status": "operational"
+        },
+        {
+          "id": "montesa_motorcycle",
+          "name": "Montesa Motorcycle",
+          "type": "Motorcycle",
+          "role": "Used during pursuit and escape operations connected to the mission.",
+          "estimated_value_usd": 12000,
+          "status": "operational"
+        }
+      ]
+    },
+
+    "skyfall": {
+      "title": "Skyfall",
+      "agent": "007",
+      "locations": [
+        {
+          "name": "Istanbul, Turkey",
+          "latitude": 41.0082,
+          "longitude": 28.9784,
+          "role": "007 pursues a mercenary who has stolen a hard drive containing sensitive MI6 agent information.",
+          "vehicles": [
+            "audi_a5"
+          ]
+        },
+        {
+          "name": "Shanghai, China",
+          "latitude": 31.2304,
+          "longitude": 121.4737,
+          "role": "007 follows Patrice and investigates the transfer of the stolen information.",
+          "vehicles": []
+        },
+        {
+          "name": "Macau",
+          "latitude": 22.1987,
+          "longitude": 113.5439,
+          "role": "007 tracks Patrice's employer and follows the trail toward Silva.",
+          "vehicles": []
+        },
+        {
+          "name": "London, United Kingdom",
+          "latitude": 51.5074,
+          "longitude": -0.1278,
+          "role": "007 returns to MI6 after the organization is attacked and helps protect M from Silva.",
+          "vehicles": [
+            "mercedes_benz_s_class",
+            "london_underground_train"
+          ]
+        },
+        {
+          "name": "Skyfall, Scotland",
+          "latitude": 56.0000,
+          "longitude": -5.0000,
+          "role": "007 takes M to his ancestral home and defends the estate against Silva's assault.",
+          "vehicles": [
+            "aston_martin_db5",
+            "land_rover_defender",
+            "aw101_helicopter"
+          ]
+        }
+      ],
+      "vehicles": [
+        {
+          "id": "audi_a5",
+          "name": "Audi A5",
+          "type": "Sports Sedan",
+          "role": "Used during the Istanbul pursuit at the beginning of the mission.",
+          "estimated_value_usd": 45000,
+          "status": "destroyed"
+        },
+        {
+          "id": "aston_martin_db5",
+          "name": "Aston Martin DB5",
+          "type": "Classic Sports Car",
+          "role": "Used by Bond to transport M to Skyfall and during the defense of the estate.",
+          "estimated_value_usd": 1200000,
+          "status": "destroyed"
+        },
+        {
+          "id": "land_rover_defender",
+          "name": "Land Rover Defender",
+          "type": "SUV",
+          "role": "Used during operations connected to the pursuit of Silva.",
+          "estimated_value_usd": 60000,
+          "status": "operational"
+        },
+        {
+          "id": "mercedes_benz_s_class",
+          "name": "Mercedes-Benz S-Class",
+          "type": "Luxury Sedan",
+          "role": "Used during Bond's operations in London.",
+          "estimated_value_usd": 120000,
+          "status": "operational"
+        },
+        {
+          "id": "london_underground_train",
+          "name": "London Underground Train",
+          "type": "Train",
+          "role": "Used by Bond during the pursuit of Silva through London.",
+          "estimated_value_usd": 10000000,
+          "status": "damaged"
+        },
+        {
+          "id": "aw101_helicopter",
+          "name": "AW101 Helicopter",
+          "type": "Military Helicopter",
+          "role": "Used by Silva's forces during the assault on Skyfall.",
+          "estimated_value_usd": 20000000,
+          "status": "destroyed"
+        }
+      ]
+    },
+
+    "spectre": {
+      "title": "Spectre",
+      "agent": "007",
+      "locations": [
+        {
+          "name": "Mexico City, Mexico",
+          "latitude": 19.4326,
+          "longitude": -99.1332,
+          "role": "007 conducts a covert operation targeting Marco Sciarra during the Day of the Dead festivities.",
+          "vehicles": []
+        },
+        {
+          "name": "Rome, Italy",
+          "latitude": 41.9028,
+          "longitude": 12.4964,
+          "role": "007 infiltrates a SPECTRE meeting and investigates the organization after learning about Sciarra's connections.",
+          "vehicles": [
+            "aston_martin_db10",
+            "jaguar_c_x75"
+          ]
+        },
+        {
+          "name": "Austria",
+          "latitude": 47.5162,
+          "longitude": 14.5501,
+          "role": "007 searches for information about Mr. White and discovers the connection between SPECTRE and Madeleine Swann.",
+          "vehicles": []
+        },
+        {
+          "name": "Tangier, Morocco",
+          "latitude": 35.7595,
+          "longitude": -5.834,
+          "role": "007 and Madeleine investigate Mr. White's final clues and uncover information leading to SPECTRE's operations.",
+          "vehicles": [
+            "britten_norman_islander"
+          ]
+        },
+        {
+          "name": "Morocco",
+          "latitude": 31.7917,
+          "longitude": -7.0926,
+          "role": "007 infiltrates a SPECTRE facility and discovers the organization's broader network.",
+          "vehicles": [
+            "britten_norman_islander"
+          ]
+        },
+        {
+          "name": "London, United Kingdom",
+          "latitude": 51.5074,
+          "longitude": -0.1278,
+          "role": "007 returns to London and confronts Blofeld while attempting to rescue Madeleine and stop SPECTRE.",
+          "vehicles": [
+            "aston_martin_db5",
+            "agusta_westland_aw109"
+          ]
+        }
+      ],
+      "vehicles": [
+        {
+          "id": "aston_martin_db10",
+          "name": "Aston Martin DB10",
+          "type": "Sports Car",
+          "role": "Borrowed by Bond for his unauthorized mission in Rome and used during the chase against SPECTRE.",
+          "estimated_value_usd": 3500000,
+          "status": "destroyed"
+        },
+        {
+          "id": "jaguar_c_x75",
+          "name": "Jaguar C-X75",
+          "type": "Sports Car",
+          "role": "Used by Hinx to pursue Bond through Rome.",
+          "estimated_value_usd": 1000000,
+          "status": "destroyed"
+        },
+        {
+          "id": "aston_martin_db5",
+          "name": "Aston Martin DB5",
+          "type": "Classic Sports Car",
+          "role": "Recovered and restored by Q and used by Bond and Madeleine at the end of the mission.",
+          "estimated_value_usd": 1200000,
+          "status": "operational"
+        },
+        {
+          "id": "land_rover_defender_bigfoot",
+          "name": "Land Rover Defender Bigfoot",
+          "type": "SUV",
+          "role": "Used by SPECTRE forces during the pursuit and capture of Madeleine.",
+          "estimated_value_usd": 150000,
+          "status": "operational"
+        },
+        {
+          "id": "britten_norman_islander",
+          "name": "Britten-Norman Islander",
+          "type": "Aircraft",
+          "role": "Used during operations connected to the Morocco phase of the mission.",
+          "estimated_value_usd": 3000000,
+          "status": "operational"
+        },
+        {
+          "id": "agusta_westland_aw109",
+          "name": "AgustaWestland AW109",
+          "type": "Helicopter",
+          "role": "Used during the final pursuit and confrontation involving SPECTRE.",
+          "estimated_value_usd": 7000000,
+          "status": "operational"
+        }
+      ]
+    },
+
+    "no_time_to_die": {
+      "title": "No Time to Die",
+      "agent": "007",
+      "locations": [
+        {
+          "name": "Matera, Italy",
+          "latitude": 40.6664,
+          "longitude": 16.6043,
+          "role": "007 visits Vesper's grave, becomes the target of an attack, and later escapes with Madeleine.",
+          "vehicles": [
+            "aston_martin_db5"
+          ]
+        },
+        {
+          "name": "London, United Kingdom",
+          "latitude": 51.5074,
+          "longitude": -0.1278,
+          "role": "007 returns to MI6-related operations after being recruited to investigate a stolen biological weapon.",
+          "vehicles": [
+            "aston_martin_dbs_superleggera"
+          ]
+        },
+        {
+          "name": "Jamaica",
+          "latitude": 18.1096,
+          "longitude": -77.2975,
+          "role": "007 lives in retirement before being approached about the stolen Heracles biological weapon.",
+          "vehicles": [
+            "land_rover_series_iii",
+            "spirit_46"
+          ]
+        },
+        {
+          "name": "Cuba",
+          "latitude": 21.5218,
+          "longitude": -77.7812,
+          "role": "007 infiltrates a SPECTRE gathering with Nomi and attempts to recover information about the Heracles weapon.",
+          "vehicles": []
+        },
+        {
+          "name": "Norway",
+          "latitude": 60.472,
+          "longitude": 8.4689,
+          "role": "007 travels with Madeleine and Mathilde while investigating Safin and attempting to protect his family.",
+          "vehicles": [
+            "aston_martin_v8",
+            "toyota_land_cruiser",
+            "triumph_tiger_900",
+            "triumph_tiger_1200"
+          ]
+        },
+        {
+          "name": "Scotland",
+          "latitude": 56.4907,
+          "longitude": -4.2026,
+          "role": "007 participates in the pursuit of Safin's forces and protects Madeleine and Mathilde.",
+          "vehicles": []
+        },
+        {
+          "name": "Safin's Island",
+          "latitude": 35.0,
+          "longitude": 139.0,
+          "role": "007 infiltrates Safin's base to rescue Madeleine and stop the distribution of the Heracles weapon.",
+          "vehicles": [
+            "c17_globemaster"
+          ]
+        }
+      ],
+      "vehicles": [
+        {
+          "id": "aston_martin_db5",
+          "name": "Aston Martin DB5",
+          "type": "Classic Sports Car",
+          "role": "Driven by Bond and Madeleine in Matera and equipped with defensive weapons used during the attack.",
+          "estimated_value_usd": 1200000,
+          "status": "damaged"
+        },
+        {
+          "id": "aston_martin_v8",
+          "name": "Aston Martin V8",
+          "type": "Sports Car",
+          "role": "Used by Bond during the Norway operation and equipped with weapons and defensive systems.",
+          "estimated_value_usd": 50000,
+          "status": "damaged"
+        },
+        {
+          "id": "aston_martin_dbs_superleggera",
+          "name": "Aston Martin DBS Superleggera",
+          "type": "Sports Car",
+          "role": "Used by Bond during the mission as a high-performance operational vehicle.",
+          "estimated_value_usd": 320000,
+          "status": "operational"
+        },
+        {
+          "id": "land_rover_series_iii",
+          "name": "Land Rover Series III",
+          "type": "Off-Road Vehicle",
+          "role": "Used during Bond's operations in Jamaica and surrounding areas.",
+          "estimated_value_usd": 30000,
+          "status": "operational"
+        },
+        {
+          "id": "toyota_land_cruiser",
+          "name": "Toyota Land Cruiser",
+          "type": "SUV",
+          "role": "Used during the Norway pursuit and escape operations.",
+          "estimated_value_usd": 90000,
+          "status": "damaged"
+        },
+        {
+          "id": "triumph_tiger_900",
+          "name": "Triumph Tiger 900",
+          "type": "Motorcycle",
+          "role": "Used during the Norway pursuit.",
+          "estimated_value_usd": 15000,
+          "status": "damaged"
+        },
+        {
+          "id": "triumph_tiger_1200",
+          "name": "Triumph Tiger 1200",
+          "type": "Motorcycle",
+          "role": "Used during the pursuit and escape operations in Norway.",
+          "estimated_value_usd": 22000,
+          "status": "operational"
+        },
+        {
+          "id": "spirit_46",
+          "name": "Spirit 46",
+          "type": "Sailing Yacht",
+          "role": "Used during Bond's retirement period and maritime operations.",
+          "estimated_value_usd": 1000000,
+          "status": "operational"
+        },
+        {
+          "id": "c17_globemaster",
+          "name": "C-17 Globemaster",
+          "type": "Military Transport Aircraft",
+          "role": "Used during the military operation connected to the final assault.",
+          "estimated_value_usd": 300000000,
+          "status": "operational"
+        }
+      ]
+    }
+  }
+}
